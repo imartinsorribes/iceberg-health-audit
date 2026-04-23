@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Drafts that should never reach the public repo
+assets/*.original.*
+assets/*_raw.*
+assets/*_real.*
